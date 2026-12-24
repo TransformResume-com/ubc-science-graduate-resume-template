@@ -10,6 +10,14 @@
 
 A two-page resume for science and engineering graduates and researchers. Opens with a technical skills summary, then industrial and research experience with dated roles, and education, in a centred serif layout with green headings.
 
+## Who this is for
+
+Students and graduates of UBC Science Graduate (UBC) writing a resume or CV for internships, placements and jobs.
+
+## Keywords
+
+UBC Science Graduate resume template, UBC Science Graduate resume, UBC Science Graduate CV, UBC resume template, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
